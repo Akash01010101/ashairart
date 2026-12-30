@@ -187,7 +187,7 @@ const VariableProximity = forwardRef<HTMLSpanElement, VariableProximityProps>((p
     const growth = (Number(scale) || 1) - 1;
     const rise = Number(lift) || 0;
     const transformed = growth !== 0 || rise !== 0;
-    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const reduced = false;
     const waving = idleWave && !reduced;
     let frame = 0;
     let lastTime = 0;

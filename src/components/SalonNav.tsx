@@ -111,10 +111,10 @@ export function SalonNav() {
       </div>
 
       {/* Mobile / Tablet Brand Header + StaggeredMenu */}
-      <div className="pointer-events-none fixed inset-x-0 top-0 z-50 flex h-[64px] items-center justify-between px-4 lg:hidden">
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-[55] flex h-[64px] items-center justify-between px-4 lg:hidden">
         <a
           href="#top"
-          className="pointer-events-auto flex items-center gap-2 rounded-full border border-[#9CE0C4]/25 bg-[#081F1A]/82 px-3 py-1.5 backdrop-blur-md"
+          className="pointer-events-auto flex items-center gap-2 rounded-full border border-[#9CE0C4]/30 bg-[#081F1A]/90 px-3 py-1.5 shadow-[0_8px_24px_rgba(0,0,0,0.32)] backdrop-blur-md"
         >
           <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#9CE0C4] font-display text-[11px] font-bold text-[#081F1A]">
             AS

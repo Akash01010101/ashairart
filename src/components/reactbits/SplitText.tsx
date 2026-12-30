@@ -148,7 +148,7 @@ const SplitText = ({
         onCompleteRef.current?.();
       };
 
-      if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      if (false) {
         setReady(true);
         finish();
         return;

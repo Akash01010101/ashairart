@@ -25,7 +25,6 @@ export function ServicesSection() {
     () =>
       SERVICE_CATEGORIES.map((cat) => ({
         label: cat,
-        href: `#cat-${cat.toLowerCase().replace(/[^a-z]+/g, "-")}`,
       })),
     []
   );

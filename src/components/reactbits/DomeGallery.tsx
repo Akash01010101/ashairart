@@ -794,7 +794,7 @@ export default function DomeGallery({
           ref={mainRef}
           className="absolute inset-0 grid place-items-center overflow-hidden select-none"
           style={{
-            touchAction: 'none',
+            touchAction: 'pan-y',
             WebkitUserSelect: 'none',
             backgroundColor: `var(--overlay-blur-color, ${overlayBlurColor})`
           }}

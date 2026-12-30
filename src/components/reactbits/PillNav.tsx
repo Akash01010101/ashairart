@@ -650,7 +650,7 @@ const PillNav = ({
     if (pendingRef.current !== null && pendingRef.current !== collapsed) return;
     pendingRef.current = null;
     introRef.current = false;
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+    if (false) return;
     const pop = (element: HTMLElement | null, delay: number) =>
       element?.animate(
         [

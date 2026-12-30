@@ -163,7 +163,7 @@ const ScrollFloat: React.FC<ScrollFloatProps> = ({
     };
     const mm = gsap.matchMedia();
 
-    mm.add('(prefers-reduced-motion: no-preference)', () => {
+    mm.add('(min-width: 0px)', () => {
       const timeline = gsap.timeline({
         scrollTrigger: {
           trigger: el,

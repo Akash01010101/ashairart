@@ -25,11 +25,11 @@ export function LookbookSection() {
 
   const accordionItems = useMemo(
     () => [
-      { image: SALON_PHOTOS[0].src, title: SALON_PHOTOS[0].label, subtitle: "Indralok Phase 2" },
-      { image: SALON_PHOTOS[2].src, title: SALON_PHOTOS[2].label, subtitle: "In the chair" },
-      { image: SALON_PHOTOS[3].src, title: SALON_PHOTOS[3].label, subtitle: "Mirror stations" },
-      { image: SALON_PHOTOS[5].src, title: SALON_PHOTOS[5].label, subtitle: "Haircare shelves" },
-      { image: SALON_PHOTOS[8].src, title: SALON_PHOTOS[8].label, subtitle: "Celebration entry" },
+      { image: SALON_PHOTOS[0].src, label: SALON_PHOTOS[0].label, title: SALON_PHOTOS[0].label, subtitle: "Indralok Phase 2" },
+      { image: SALON_PHOTOS[2].src, label: SALON_PHOTOS[2].label, title: SALON_PHOTOS[2].label, subtitle: "In the chair" },
+      { image: SALON_PHOTOS[3].src, label: SALON_PHOTOS[3].label, title: SALON_PHOTOS[3].label, subtitle: "Mirror stations" },
+      { image: SALON_PHOTOS[5].src, label: SALON_PHOTOS[5].label, title: SALON_PHOTOS[5].label, subtitle: "Haircare shelves" },
+      { image: SALON_PHOTOS[8].src, label: SALON_PHOTOS[8].label, title: SALON_PHOTOS[8].label, subtitle: "Celebration entry" },
     ],
     []
   );
@@ -122,7 +122,7 @@ export function LookbookSection() {
               radius={16}
               grayscale={true}
               tilt={0}
-              trigger="hover"
+              trigger="click"
             />
           </div>
 
