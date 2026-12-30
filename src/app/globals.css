@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+:root {
+  --font-bricolage: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-instrument-serif: "Instrument Serif", Georgia, serif;
+  --font-onest: "Onest", system-ui, sans-serif;
+
+  /* Completely fresh Botanical Emerald, Porcelain Silk, Liquid Chrome & Bridal Rose-Coral palette */
+  --emerald-deep: #081f1a;
+  --emerald-mid: #0f332b;
+  --emerald-card: #0c2922;
+  --porcelain: #f5f3ee;
+  --sage-tint: #e3ece6;
+  --mint-chrome: #9ce0c4;
+  --silver: #d9e2df;
+  --rose-coral: #d96b70;
+  --ink-dark: #0e1c18;
+  --muted-light: #4f635c;
+  --muted-dark: #a6beb5;
+}
+
+@theme inline {
+  --color-emerald-deep: var(--emerald-deep);
+  --color-emerald-mid: var(--emerald-mid);
+  --color-porcelain: var(--porcelain);
+  --color-sage: var(--sage-tint);
+  --color-mint: var(--mint-chrome);
+  --color-rose: var(--rose-coral);
+  --font-display: var(--font-bricolage), system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), Georgia, serif;
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--emerald-deep);
+  color: var(--porcelain);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--emerald-deep);
+  color: var(--porcelain);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  caret-color: var(--mint-chrome);
+}
+
+::selection {
+  background-color: var(--mint-chrome);
+  color: var(--emerald-deep);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--emerald-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 224, 196, 0.35);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 224, 196, 0.65);
+}
+
+:focus-visible {
+  outline: 2px solid var(--mint-chrome);
+  outline-offset: 3px;
+}
+
+.font-display {
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+}
+
+.font-editorial {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .wrap {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+    padding-inline: 20px;
+  }
+  @media (min-width: 768px) {
+    .wrap {
+      padding-inline: 44px;
+    }
+  }
+  @media (min-width: 1280px) {
+    .wrap {
+      padding-inline: 64px;
+    }
+  }
+
+  .btn-salon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    min-height: 48px;
+    padding-inline: 1.5rem;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition:
+      background-color 0.25s ease,
+      color 0.25s ease,
+      border-color 0.25s ease,
+      transform 0.16s ease;
+  }
+
+  .btn-salon:active {
+    transform: scale(0.975);
+  }
+
+  .btn-mint {
+    background-color: var(--mint-chrome);
+    color: var(--emerald-deep);
+    border: 1px solid var(--mint-chrome);
+  }
+
+  .btn-mint:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+  }
+
+  .btn-rose {
+    background-color: var(--rose-coral);
+    color: #ffffff;
+    border: 1px solid var(--rose-coral);
+  }
+
+  .btn-rose:hover {
+    background-color: #e47e83;
+    border-color: #e47e83;
+  }
+
+  .btn-chrome-outline {
+    background-color: rgba(8, 31, 26, 0.45);
+    color: var(--porcelain);
+    border: 1px solid rgba(156, 224, 196, 0.42);
+    backdrop-filter: blur(10px);
+  }
+
+  .btn-chrome-outline:hover {
+    border-color: var(--mint-chrome);
+    color: var(--mint-chrome);
+  }
+
+  .btn-emerald {
+    background-color: var(--emerald-deep);
+    color: var(--porcelain);
+    border: 1px solid var(--emerald-deep);
+  }
+
+  .btn-emerald:hover {
+    background-color: var(--emerald-mid);
+    border-color: var(--emerald-mid);
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.85); opacity: 0; }
+}
+
+.animate-pulse-dot {
+  animation: pulse-dot 2.1s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
