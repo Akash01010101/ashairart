@@ -243,12 +243,12 @@ export function HeroSection() {
                 </div>
               </div>
 
-              {/* Floating thumbnail peek (desktop/tablet accent) */}
+              {/* Floating thumbnail peek (top-right accent, zero overlap with caption) */}
               <button
                 type="button"
                 onClick={() => setSlideIdx(2)}
                 aria-label="Preview AS Hair Art signboard"
-                className="group absolute -bottom-5 -left-6 z-20 hidden w-[132px] cursor-pointer overflow-hidden rounded-[14px] border border-[#9CE0C4]/40 bg-[#081F1A] p-1 shadow-[0_18px_40px_rgba(0,0,0,0.55)] transition-transform duration-300 hover:-translate-y-1 sm:block"
+                className="group absolute -right-5 -top-6 z-20 hidden w-[132px] cursor-pointer overflow-hidden rounded-[14px] border border-[#9CE0C4]/40 bg-[#081F1A] p-1 shadow-[0_18px_40px_rgba(0,0,0,0.55)] transition-transform duration-300 hover:-translate-y-1 sm:block"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px]">
                   <Image
