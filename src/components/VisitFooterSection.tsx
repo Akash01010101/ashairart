@@ -151,8 +151,8 @@ export function VisitFooterSection() {
           <div className="lg:col-span-5">
             <div className="relative mb-6 aspect-[16/9] w-full overflow-hidden rounded-[18px] border border-[#9CE0C4]/25 bg-black">
               <Image
-                src={SALON_PHOTOS[7].src}
-                alt={SALON_PHOTOS[7].alt}
+                src={(SALON_PHOTOS.find((p) => p.id === "sign") ?? SALON_PHOTOS[0]).src}
+                alt={(SALON_PHOTOS.find((p) => p.id === "sign") ?? SALON_PHOTOS[0]).alt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 480px"
                 className="object-cover"

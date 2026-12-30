@@ -14,6 +14,8 @@ import GradualBlur from "./reactbits/GradualBlur";
  * 3D DomeGallery + AccordionGallery + swipeable Stack + Masonry with built-in lightbox.
  */
 export function LookbookSection() {
+  const byId = (id: string) => SALON_PHOTOS.find((p) => p.id === id) ?? SALON_PHOTOS[0];
+
   const domeImages = useMemo(
     () =>
       SALON_PHOTOS.slice(0, 12).map((p) => ({
@@ -23,20 +25,24 @@ export function LookbookSection() {
     []
   );
 
-  const accordionItems = useMemo(
-    () => [
-      { image: SALON_PHOTOS[0].src, label: SALON_PHOTOS[0].label, title: SALON_PHOTOS[0].label, subtitle: "Indralok Phase 2" },
-      { image: SALON_PHOTOS[2].src, label: SALON_PHOTOS[2].label, title: SALON_PHOTOS[2].label, subtitle: "In the chair" },
-      { image: SALON_PHOTOS[3].src, label: SALON_PHOTOS[3].label, title: SALON_PHOTOS[3].label, subtitle: "Mirror stations" },
-      { image: SALON_PHOTOS[5].src, label: SALON_PHOTOS[5].label, title: SALON_PHOTOS[5].label, subtitle: "Haircare shelves" },
-      { image: SALON_PHOTOS[8].src, label: SALON_PHOTOS[8].label, title: SALON_PHOTOS[8].label, subtitle: "Celebration entry" },
-    ],
-    []
-  );
+  const accordionItems = useMemo(() => {
+    const hero = byId("hero");
+    const wide = byId("wide");
+    const stations = byId("stations");
+    const shelves = byId("shelves");
+    const reception = byId("reception");
+    return [
+      { image: hero.src, label: hero.label, title: hero.label, subtitle: "Indralok Phase 2" },
+      { image: wide.src, label: wide.label, title: wide.label, subtitle: "Main styling floor" },
+      { image: stations.src, label: stations.label, title: stations.label, subtitle: "Mirror stations" },
+      { image: shelves.src, label: shelves.label, title: shelves.label, subtitle: "Haircare shelves" },
+      { image: reception.src, label: reception.label, title: reception.label, subtitle: "Chairs & mirrors" },
+    ];
+  }, []);
 
   const stackCards = useMemo(
     () =>
-      [SALON_PHOTOS[6], SALON_PHOTOS[7], SALON_PHOTOS[4], SALON_PHOTOS[0]].map((p) => (
+      [byId("front"), byId("sign"), byId("reception"), byId("hero")].map((p) => (
         <div
           key={p.id}
           className="relative h-full w-full overflow-hidden rounded-[18px] bg-[#081F1A]"
@@ -151,12 +157,12 @@ export function LookbookSection() {
 
         {/* 3. Real Mixed-Ratio Masonry Grid with built-in Keyboard Lightbox */}
         <div className="border-t border-[#081F1A]/12 pt-14">
-          <div className="mb-8 flex items-baseline justify-between gap-4">
+          <div className="mb-8 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <h3 className="font-display text-2xl font-semibold">
               Full gallery archive
             </h3>
             <span className="text-[13px] text-[#4F635C]">
-              Click any photo to open lightbox
+              Tap any photo to open lightbox
             </span>
           </div>
 

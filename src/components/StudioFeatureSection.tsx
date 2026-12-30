@@ -34,8 +34,8 @@ export function StudioFeatureSection() {
       </div>
 
       <ScrollExpand
-        src={SALON_PHOTOS[1].src}
-        alt={SALON_PHOTOS[1].alt}
+        src={(SALON_PHOTOS.find((p) => p.id === "wide") ?? SALON_PHOTOS[0]).src}
+        alt={(SALON_PHOTOS.find((p) => p.id === "wide") ?? SALON_PHOTOS[0]).alt}
         mediaType="image"
         title="Inside As Hair Art"
         scrollHint="Scroll to step inside"
