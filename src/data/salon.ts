@@ -59,8 +59,11 @@ export const SALON = {
   justdialPhoneDisplay: "07947420738",
   email: "vs4571315@gmail.com",
   mailtoHref: "mailto:vs4571315@gmail.com",
-  instagramHandle: "@as_hair_art_unisex_salon",
-  instagramUrl: "https://instagram.com/as_hair_art_unisex_salon",
+  whatsappUrl:
+    "https://wa.me/919820539336?text=" +
+    encodeURIComponent(
+      "Hello As Hair Art (Unisex), I would like to enquire about your salon services and book an appointment."
+    ),
   justdialUrl: "https://www.justdial.com/DT-43A7RRX2",
   rating: {
     average: 4.2,

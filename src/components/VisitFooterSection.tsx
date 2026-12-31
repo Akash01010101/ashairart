@@ -7,10 +7,10 @@ import {
   Banknote,
   Clock,
   CreditCard,
-  Instagram,
   Landmark,
   Mail,
   MapPin,
+  MessageCircle,
   Phone,
   Smartphone,
   Star,
@@ -256,13 +256,13 @@ export function VisitFooterSection() {
               <span>{SALON.email}</span>
             </a>
             <a
-              href={SALON.instagramUrl}
+              href={SALON.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-[14px] text-[#C6D8D1] hover:text-[#9CE0C4]"
             >
-              <Instagram className="h-4 w-4 text-[#D96B70]" />
-              <span>{SALON.instagramHandle}</span>
+              <MessageCircle className="h-4 w-4 text-[#9CE0C4]" />
+              <span>Chat on WhatsApp</span>
             </a>
           </div>
         </div>

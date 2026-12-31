@@ -9,7 +9,7 @@ import Folder from "./reactbits/Folder";
 
 /**
  * LiquidChrome silver-mirror showcase hosting ReflectiveCard (salon mirror motif!),
- * 3D holographic ProfileCard (Instagram/Contact), and interactive opening Folder.
+ * 3D holographic ProfileCard (WhatsApp/Contact), and interactive opening Folder.
  */
 export function MirrorIdentitySection() {
   const folderItems = useMemo(
@@ -97,10 +97,10 @@ export function MirrorIdentitySection() {
               avatarUrl={(SALON_PHOTOS.find((p) => p.id === "new-storefront") ?? SALON_PHOTOS[0]).src}
               name={SALON.name}
               title="Unisex Salon & Bridal Studio"
-              handle="as_hair_art"
+              handle="9820539336"
               status="Open till 10 PM"
               statusColor="#9CE0C4"
-              contactText="Instagram"
+              contactText="WhatsApp"
               showUserInfo={true}
               theme="dark"
               backdropColor="#0C2922"
@@ -108,7 +108,7 @@ export function MirrorIdentitySection() {
               holo={0.55}
               enableTilt={true}
               onContactClick={() =>
-                window.open(SALON.instagramUrl, "_blank", "noopener,noreferrer")
+                window.open(SALON.whatsappUrl, "_blank", "noopener,noreferrer")
               }
             />
           </div>

@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "motion/react";
-import { ArrowDown, Calendar, ChevronRight, Instagram, Phone, Star } from "lucide-react";
+import { ArrowDown, Calendar, ChevronRight, MessageCircle, Phone, Star } from "lucide-react";
 import { getSalonOpenStatus, SALON } from "@/data/salon";
 import SoftAurora from "./reactbits/SoftAurora";
 import Noise from "./reactbits/Noise";
@@ -146,7 +146,7 @@ export function HeroSection() {
               — led by {SALON.proprietor} with home services available.
             </p>
 
-            {/* Primary Call + Interactive Appointment Stepper + Instagram */}
+            {/* Primary Call + WhatsApp + Interactive Appointment Stepper */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
               <Magnet>
                 <a href={SALON.telHref} className="btn-salon btn-mint w-full sm:w-auto">
@@ -155,19 +155,19 @@ export function HeroSection() {
                 </a>
               </Magnet>
 
-              <a href="#book" className="btn-salon btn-rose w-full sm:w-auto">
-                <Calendar className="h-4 w-4" aria-hidden="true" />
-                <span>Book Appointment</span>
-              </a>
-
               <a
-                href={SALON.instagramUrl}
+                href={SALON.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-salon btn-chrome-outline w-full sm:w-auto"
               >
-                <Instagram className="h-4 w-4 text-[#9CE0C4]" aria-hidden="true" />
-                <span>Instagram</span>
+                <MessageCircle className="h-4 w-4 text-[#9CE0C4]" aria-hidden="true" />
+                <span>WhatsApp</span>
+              </a>
+
+              <a href="#book" className="btn-salon btn-rose w-full sm:w-auto">
+                <Calendar className="h-4 w-4" aria-hidden="true" />
+                <span>Book Appointment</span>
               </a>
             </div>
           </div>

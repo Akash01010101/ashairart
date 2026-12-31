@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { Instagram, Mail, Phone } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import {
   buildBookingMailto,
   buildOptionalWhatsAppUrl,
@@ -18,8 +18,7 @@ const MODES = ["At Salon (Indralok Phase 2)", "Home Service Request"];
 
 /**
  * Interactive 4-step Appointment Request Wizard powered by React Bits Stepper.
- * Uses ONLY verified contact channels (Call 07947420738, Email vs4571315@gmail.com,
- * Instagram DM) — with an optional WhatsApp slot ready if owner supplies a real number.
+ * Uses ONLY verified direct contact channels (Call, WhatsApp & Email).
  */
 export function BookingStepperSection() {
   const [category, setCategory] = useState<ServiceCategoryKey>("Hair Care");
@@ -62,7 +61,7 @@ export function BookingStepperSection() {
           </h2>
           <p className="mt-3 text-[15px] text-[#4F635C]">
             Pick your treatment and preferred slot, then confirm directly via
-            phone call, email, or Instagram DM.
+            phone call, WhatsApp, or email.
           </p>
         </div>
 
@@ -236,13 +235,13 @@ export function BookingStepperSection() {
                     <span>Email Request</span>
                   </a>
                   <a
-                    href={optionalWa ?? SALON.instagramUrl}
+                    href={optionalWa ?? SALON.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-salon btn-chrome-outline"
                   >
-                    <Instagram className="h-4 w-4 text-[#9CE0C4]" />
-                    <span>{optionalWa ? "WhatsApp" : "Instagram DM"}</span>
+                    <MessageCircle className="h-4 w-4 text-[#9CE0C4]" />
+                    <span>WhatsApp</span>
                   </a>
                 </div>
               </div>

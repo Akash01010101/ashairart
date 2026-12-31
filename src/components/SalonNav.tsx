@@ -40,9 +40,9 @@ export function SalonNav() {
 
   const socialItems = useMemo(
     () => [
-      { label: "Instagram", link: SALON.instagramUrl },
+      { label: "Call", link: SALON.telHref },
+      { label: "WhatsApp", link: SALON.whatsappUrl },
       { label: "Justdial", link: SALON.justdialUrl },
-      { label: "Email", link: SALON.mailtoHref },
     ],
     []
   );

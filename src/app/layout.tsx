@@ -42,7 +42,7 @@ const jsonLd = {
   telephone: SALON.phoneDisplay,
   email: SALON.email,
   priceRange: SALON.priceCategory,
-  sameAs: [SALON.instagramUrl, SALON.justdialUrl],
+  sameAs: [SALON.justdialUrl],
   address: {
     "@type": "PostalAddress",
     streetAddress: `${SALON.addressLine1}, ${SALON.addressLine2}`,

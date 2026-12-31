@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Calendar, Instagram, Phone } from "lucide-react";
+import { Calendar, MessageCircle, Phone } from "lucide-react";
 import { SALON } from "@/data/salon";
 
 export function MobileStickyBar() {
@@ -16,18 +16,21 @@ export function MobileStickyBar() {
           <Phone className="h-4 w-4" />
           <span>Call</span>
         </a>
-        <a href="#book" className="btn-salon btn-rose !min-h-[44px] !px-3 !text-[13px]">
-          <Calendar className="h-4 w-4" />
-          <span>Book</span>
-        </a>
         <a
-          href={SALON.instagramUrl}
+          href={SALON.whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Open Instagram"
-          className="btn-salon btn-chrome-outline !min-h-[44px] !w-[46px] !px-0"
+          className="btn-salon btn-chrome-outline !min-h-[44px] !px-3 !text-[13px]"
         >
-          <Instagram className="h-4 w-4 text-[#9CE0C4]" />
+          <MessageCircle className="h-4 w-4 text-[#9CE0C4]" />
+          <span>WhatsApp</span>
+        </a>
+        <a
+          href="#book"
+          aria-label="Book Appointment"
+          className="btn-salon btn-rose !min-h-[44px] !w-[46px] !px-0"
+        >
+          <Calendar className="h-4 w-4" />
         </a>
       </div>
     </nav>
