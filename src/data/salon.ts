@@ -137,23 +137,21 @@ export const SALON_SERVICES: SalonService[] = [
 ];
 
 export const SALON_PHOTOS: SalonPhoto[] = [
-  { id: "hero", src: "/images/salon-hero.jpg", alt: "As Hair Art Unisex green-wall interior, stocked shelves, wash station and salon chair", label: "Signature Studio Interior", group: "ambience", width: 1200, height: 1600 },
-  { id: "wide", src: "/images/salon-wide.jpg", alt: "Wide interior view of As Hair Art Unisex salon in Indralok Phase 2", label: "Main Styling Floor", group: "ambience", width: 1600, height: 1200 },
-  { id: "stations", src: "/images/salon-stations.jpg", alt: "Styling mirrors and dark shelves on green accent wall", label: "Mirror Stations", group: "ambience", width: 1200, height: 900 },
-  { id: "reception", src: "/images/salon-reception.jpg", alt: "Reception desk inside As Hair Art Unisex salon", label: "Reception Desk", group: "ambience", width: 1200, height: 900 },
-  { id: "shelves", src: "/images/salon-shelves.jpg", alt: "Haircare and treatment bottles lined on black floating shelves", label: "Treatment Wall", group: "ambience", width: 663, height: 1400 },
-  { id: "front", src: "/images/salon-front.jpg", alt: "Storefront glass entrance of As Hair Art Unisex in Indralok Phase 2", label: "Storefront Entrance", group: "exterior", width: 1200, height: 900 },
-  { id: "sign", src: "/images/salon-sign.jpg", alt: "Straight-on black fascia signboard reading AS Hair Art Unisex Salon", label: "AS Hair Art Fascia", group: "exterior", width: 1400, height: 788 },
-  { id: "opening", src: "/images/salon-opening.jpg", alt: "Salon doorway decorated with balloon arch", label: "Celebration Entrance", group: "exterior", width: 1200, height: 1600 },
-  { id: "mirror-alt", src: "/images/salon-mirror-alt.jpg", alt: "Alternate angle of salon mirrors and shelves", label: "Studio Angle", group: "ambience", width: 1200, height: 1600 },
-  { id: "window", src: "/images/salon-window.jpg", alt: "Storefront glass display shelves for salon haircare products", label: "Studio Window", group: "exterior", width: 568, height: 1200 },
-  { id: "sign-day", src: "/images/salon-sign-day.jpg", alt: "Daylight view of AS Hair Art signboard", label: "Daylight Signage", group: "exterior", width: 1200, height: 900 },
-  { id: "sign-angle", src: "/images/salon-sign-angle.jpg", alt: "Angled close-up of AS Hair Art Unisex signboard", label: "Signage Detail", group: "exterior", width: 1200, height: 900 },
-  { id: "sign-close", src: "/images/salon-sign-close.jpg", alt: "Close-up of AS logo on black storefront board", label: "AS Emblem", group: "exterior", width: 1200, height: 900 },
-  { id: "sign-dark", src: "/images/salon-sign-dark.jpg", alt: "Evening storefront signage view", label: "Evening Fascia", group: "exterior", width: 1200, height: 900 },
-  { id: "street-alt", src: "/images/salon-street-alt.jpg", alt: "Street-facing exterior view of As Hair Art", label: "Indralok Street View", group: "exterior", width: 1200, height: 1600 },
-  { id: "exterior-old", src: "/images/salon-exterior-old.jpg", alt: "Earlier exterior storefront photo of As Hair Art", label: "Heritage Storefront", group: "exterior", width: 1200, height: 900 },
-  { id: "sign-crop", src: "/images/salon-sign-crop.jpg", alt: "Side view of Hair Art Unisex signboard", label: "Exterior View", group: "exterior", width: 1200, height: 900 },
+  // 10 Brand-New Real Studio & Work Photos (featured first across the entire site)
+  { id: "new-storefront", src: "/images/new-storefront.jpg", alt: "Illuminated night storefront of As Hair Art Unisex Salon with glowing AS fascia and frosted glass door", label: "Lit Night Storefront", group: "exterior", width: 689, height: 1500 },
+  { id: "new-interior", src: "/images/new-interior.jpg", alt: "Renovated marble-floor interior of As Hair Art Unisex with black styling chairs and green accent wall", label: "Renovated Styling Floor", group: "ambience", width: 689, height: 1500 },
+  { id: "new-greenwall", src: "/images/new-greenwall.jpg", alt: "Backlit green-wall haircare shelves, AC, wash basin and salon chair", label: "Backlit Treatment Wall", group: "ambience", width: 689, height: 1500 },
+  { id: "new-curly-fade", src: "/images/new-curly-fade.jpg", alt: "Close-up of crisp curly hair fade styled at As Hair Art Unisex", label: "Curly Fade Finish", group: "work", width: 689, height: 1500 },
+  { id: "new-stylist-mirror", src: "/images/new-stylist-mirror.jpg", alt: "Proprietor Mr Ashish smiling in the mirror beside a client after a fresh curly haircut", label: "Client & Stylist Mirror", group: "work", width: 689, height: 1500 },
+  { id: "new-highlights", src: "/images/new-highlights.jpg", alt: "Stylist applying foil highlights and hair colour at As Hair Art Unisex", label: "Foil Highlights", group: "work", width: 689, height: 1500 },
+  { id: "new-hair-spa", src: "/images/new-hair-spa.jpg", alt: "Client relaxing under salon hair steamer during spa treatment", label: "Hair Spa & Steam", group: "work", width: 689, height: 1500 },
+  { id: "new-perm-result", src: "/images/new-perm-result.jpg", alt: "Side-profile result of glossy hair perm curls created at As Hair Art Unisex", label: "Hair Perm Result", group: "work", width: 689, height: 1500 },
+  { id: "new-perm-mirror", src: "/images/new-perm-mirror.jpg", alt: "Happy client smiling in mirror during hair perming curl-rod session", label: "Perming Session", group: "work", width: 689, height: 1500 },
+  { id: "new-perm-process", src: "/images/new-perm-process.jpg", alt: "Close-up of colour-coded hair perming curl rods wrapped cleanly", label: "Curl Rod Process", group: "work", width: 689, height: 1500 },
+
+  // 2 Crisp Landscape Shots kept strictly for wide horizontal frames (ScrollExpand & 16:9 Visit card)
+  { id: "wide", src: "/images/salon-wide.jpg", alt: "Wide interior view of As Hair Art Unisex green-wall shelves and wash basin", label: "Wide Studio View", group: "ambience", width: 1600, height: 1200 },
+  { id: "sign", src: "/images/salon-sign.jpg", alt: "Straight-on black fascia signboard reading AS Hair Art Unisex Salon", label: "Daylight AS Fascia", group: "exterior", width: 1400, height: 788 },
 ];
 
 export function getSalonOpenStatus(now: Date = new Date()) {

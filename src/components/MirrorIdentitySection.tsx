@@ -94,7 +94,7 @@ export function MirrorIdentitySection() {
           {/* 2. 3D Holographic ProfileCard */}
           <div className="flex justify-center">
             <ProfileCard
-              avatarUrl={(SALON_PHOTOS.find((p) => p.id === "sign") ?? SALON_PHOTOS[0]).src}
+              avatarUrl={(SALON_PHOTOS.find((p) => p.id === "new-storefront") ?? SALON_PHOTOS[0]).src}
               name={SALON.name}
               title="Unisex Salon & Bridal Studio"
               handle="as_hair_art"

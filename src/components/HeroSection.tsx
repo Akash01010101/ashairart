@@ -15,22 +15,28 @@ import Magnet from "./reactbits/Magnet";
 
 const HERO_SLIDES = [
   {
-    src: "/images/salon-reception.jpg",
-    alt: "Styling chairs and mirrors inside As Hair Art Unisex salon",
-    caption: "Styling Floor · Mirrors & Chairs",
+    src: "/images/new-storefront.jpg",
+    alt: "Illuminated night storefront of As Hair Art Unisex Salon with glowing AS fascia and frosted glass door",
+    caption: "Lit Night Storefront",
     tag: "Indralok Phase 2",
   },
   {
-    src: "/images/salon-wide.jpg",
-    alt: "Illuminated green-wall product shelves and wash basin at As Hair Art Unisex",
-    caption: "Haircare & Wash Station",
+    src: "/images/new-interior.jpg",
+    alt: "Renovated marble-floor interior of As Hair Art Unisex with black styling chairs and green accent wall",
+    caption: "Renovated Styling Floor",
     tag: "Signature Interior",
   },
   {
-    src: "/images/salon-sign.jpg",
-    alt: "Matte black and rose-gold AS Hair Art Unisex Salon storefront signage",
-    caption: "AS Hair Art Fascia",
-    tag: "Opposite Binisha",
+    src: "/images/new-stylist-mirror.jpg",
+    alt: "Proprietor Mr Ashish smiling beside a client with a fresh curly haircut",
+    caption: "Fresh Curly Cut · Mr Ashish",
+    tag: "Real Studio Work",
+  },
+  {
+    src: "/images/new-greenwall.jpg",
+    alt: "Backlit green-wall haircare shelves and wash station at As Hair Art Unisex",
+    caption: "Haircare & Wash Station",
+    tag: "Unisex Studio",
   },
 ] as const;
 
@@ -246,14 +252,14 @@ export function HeroSection() {
               {/* Floating thumbnail peek (top-right accent, zero overlap with caption) */}
               <button
                 type="button"
-                onClick={() => setSlideIdx(2)}
-                aria-label="Preview AS Hair Art signboard"
+                onClick={() => setSlideIdx(3)}
+                aria-label="Preview sunlit AS Hair Art green wall"
                 className="group absolute -right-5 -top-6 z-20 hidden w-[132px] cursor-pointer overflow-hidden rounded-[14px] border border-[#9CE0C4]/40 bg-[#081F1A] p-1 shadow-[0_18px_40px_rgba(0,0,0,0.55)] transition-transform duration-300 hover:-translate-y-1 sm:block"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[10px]">
                   <Image
-                    src="/images/salon-sign.jpg"
-                    alt="AS Hair Art signboard thumbnail"
+                    src="/images/new-curly-fade.jpg"
+                    alt="Curly fade hairstyle result at As Hair Art"
                     fill
                     sizes="132px"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

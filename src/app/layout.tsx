@@ -22,9 +22,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: "/images/salon-hero.jpg",
-        width: 1200,
-        height: 1600,
+        url: "/images/salon-wide.jpg",
+        width: 1600,
+        height: 1200,
         alt: "As Hair Art Unisex salon interior in Indralok Phase 2, Bhayandar East",
       },
     ],

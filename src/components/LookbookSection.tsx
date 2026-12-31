@@ -26,23 +26,23 @@ export function LookbookSection() {
   );
 
   const accordionItems = useMemo(() => {
-    const hero = byId("hero");
-    const wide = byId("wide");
-    const stations = byId("stations");
-    const shelves = byId("shelves");
-    const reception = byId("reception");
+    const storefront = byId("new-storefront");
+    const interior = byId("new-interior");
+    const highlights = byId("new-highlights");
+    const spa = byId("new-hair-spa");
+    const perm = byId("new-perm-result");
     return [
-      { image: hero.src, label: hero.label, title: hero.label, subtitle: "Indralok Phase 2" },
-      { image: wide.src, label: wide.label, title: wide.label, subtitle: "Main styling floor" },
-      { image: stations.src, label: stations.label, title: stations.label, subtitle: "Mirror stations" },
-      { image: shelves.src, label: shelves.label, title: shelves.label, subtitle: "Haircare shelves" },
-      { image: reception.src, label: reception.label, title: reception.label, subtitle: "Chairs & mirrors" },
+      { image: storefront.src, label: storefront.label, title: storefront.label, subtitle: "Illuminated AS fascia" },
+      { image: interior.src, label: interior.label, title: interior.label, subtitle: "Renovated studio" },
+      { image: highlights.src, label: highlights.label, title: highlights.label, subtitle: "Colour & foils" },
+      { image: spa.src, label: spa.label, title: spa.label, subtitle: "Steam treatment" },
+      { image: perm.src, label: perm.label, title: perm.label, subtitle: "Glossy curls" },
     ];
   }, []);
 
   const stackCards = useMemo(
     () =>
-      [byId("front"), byId("sign"), byId("reception"), byId("hero")].map((p) => (
+      [byId("new-curly-fade"), byId("new-stylist-mirror"), byId("new-perm-mirror"), byId("new-greenwall")].map((p) => (
         <div
           key={p.id}
           className="relative h-full w-full overflow-hidden rounded-[18px] bg-[#081F1A]"
@@ -92,8 +92,8 @@ export function LookbookSection() {
             </h2>
           </div>
           <p className="max-w-[38ch] text-[14px] text-[#4F635C] md:text-right">
-            Every frame is verified from the Justdial listing — stock catalogue
-            &amp; watermarked images excluded.
+            Latest real studio interior, storefront, haircut, colour, spa &amp;
+            perming photos from As Hair Art Unisex.
           </p>
         </div>
 
